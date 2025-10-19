@@ -1,0 +1,20 @@
+a=10
+b=12
+c=0
+if a and b and c:
+    print("all the num that have boolean value as true")
+else:
+    print("atleast one number has boolean value as false")
+
+
+a=10
+b=-10
+c=0
+if a>0 or b>0:
+    print("eather of the number are greater than 0")
+else:
+    print("no number is greater than 0")
+if c>0 or b>0:
+    print("eather of the number are greater than 0")
+else:
+    print("no number is greater than 0")
